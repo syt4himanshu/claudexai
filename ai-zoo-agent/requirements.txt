@@ -1,0 +1,25 @@
+# ZooAI Requirements
+# Core dependencies for the intelligent zoo guide chatbot
+
+# Wikipedia API wrapper
+wikipedia==1.4.0
+
+# Alternative: wikipedia-api (more feature-rich)
+# Wikipedia-API==0.6.0
+
+# Optional: For better text processing and NLP
+# nltk==3.8.1
+# spacy==3.7.2
+
+# Optional: For caching and performance
+# requests-cache==1.1.1
+
+# Optional: For colored terminal output
+# colorama==0.4.6
+# termcolor==2.4.0
+
+# Development dependencies
+# pytest==7.4.3
+# pytest-cov==4.1.0
+# black==23.12.1
+# flake8==7.0.0

@@ -1,0 +1,17 @@
+2026-02-07 14:42:59,551 - __main__ - INFO - Logging initialized. Log file: logs/zooai_20260207_144259.log
+2026-02-07 14:42:59,551 - __main__ - INFO - Initializing ZooAI components...
+2026-02-07 14:42:59,551 - __main__ - INFO - ZooAI initialized successfully!
+2026-02-07 14:43:03,376 - __main__ - INFO - User question: tiger
+2026-02-07 14:43:03,377 - agent - INFO - Processing question: tiger
+2026-02-07 14:43:03,377 - wikipedia_tool - INFO - Searching Wikipedia for: 'tiger species'
+2026-02-07 14:43:19,109 - wikipedia_tool - INFO - Found biological page: 'Tiger'
+2026-02-07 14:43:19,110 - agent - INFO - Successful query: tiger species
+2026-02-07 14:43:19,110 - agent - INFO - Answer generated successfully
+2026-02-07 14:43:19,110 - __main__ - INFO - Answer provided successfully
+2026-02-07 14:52:30,971 - __main__ - INFO - User question: Tiger eat men?
+2026-02-07 14:52:30,977 - agent - INFO - Processing question: Tiger eat men?
+2026-02-07 14:52:30,978 - wikipedia_tool - INFO - Searching Wikipedia for: 'tiger eat men? diet'
+2026-02-07 14:52:38,394 - wikipedia_tool - INFO - Found biological page: 'Man-eating animal'
+2026-02-07 14:52:38,396 - agent - INFO - Successful query: tiger eat men? diet
+2026-02-07 14:52:38,396 - agent - INFO - Answer generated successfully
+2026-02-07 14:52:38,396 - __main__ - INFO - Answer provided successfully
